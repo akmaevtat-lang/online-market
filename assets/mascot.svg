@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="216" viewBox="52 14 256 216" fill="none">
+  <style>
+    .hello-arm { transform-box: fill-box; transform-origin: 0% 0%; transform: rotate(0deg); }
+    .mascot-eyes { transform-box: fill-box; transform-origin: center; }
+    @keyframes greet-and-rest {
+      0% { transform: rotate(-83deg); }
+      14% { transform: rotate(-104deg); }
+      28% { transform: rotate(-72deg); }
+      42% { transform: rotate(-104deg); }
+      56% { transform: rotate(-74deg); }
+      68% { transform: rotate(-92deg); }
+      100% { transform: rotate(0deg); }
+    }
+    @keyframes blink {
+      0%, 45%, 52%, 92%, 100% { transform: scaleY(1); }
+      48%, 95% { transform: scaleY(.1); }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .hello-arm { animation: greet-and-rest 2.8s ease-in-out both; }
+      .mascot-eyes { animation: blink 6.4s 2.8s infinite ease-in-out; }
+    }
+  </style>
+  <defs>
+    <linearGradient id="body" x1="114" y1="66" x2="244" y2="202" gradientUnits="userSpaceOnUse"><stop stop-color="#81D6A9"/><stop offset=".45" stop-color="#38A778"/><stop offset="1" stop-color="#087353"/></linearGradient>
+    <linearGradient id="head" x1="110" y1="45" x2="245" y2="146" gradientUnits="userSpaceOnUse"><stop stop-color="#BCF2CF"/><stop offset=".47" stop-color="#72CC9C"/><stop offset="1" stop-color="#169567"/></linearGradient>
+    <linearGradient id="screen" x1="130" y1="69" x2="232" y2="122" gradientUnits="userSpaceOnUse"><stop stop-color="#FBFFF8"/><stop offset="1" stop-color="#D9F0E2"/></linearGradient>
+    <linearGradient id="arm" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#83DCAB"/><stop offset="1" stop-color="#0B7955"/></linearGradient>
+    <radialGradient id="halo"><stop stop-color="#FFF" stop-opacity=".85"/><stop offset="1" stop-color="#F4FFF6" stop-opacity="0"/></radialGradient>
+    <linearGradient id="badge" x1="244" y1="42" x2="303" y2="102" gradientUnits="userSpaceOnUse"><stop stop-color="#fff"/><stop offset="1" stop-color="#C9F0DC"/></linearGradient>
+    <filter id="shadow" x="-35%" y="-35%" width="170%" height="180%"><feDropShadow dx="0" dy="7" stdDeviation="7" flood-color="#276447" flood-opacity=".17"/></filter>
+    <filter id="smallShadow" x="-30%" y="-30%" width="160%" height="180%"><feDropShadow dx="0" dy="4" stdDeviation="4" flood-color="#276447" flood-opacity=".16"/></filter>
+  </defs>
+  <circle cx="180" cy="107" r="118" fill="url(#halo)"/>
+  <ellipse cx="176" cy="213" rx="83" ry="9" fill="#28794D" opacity=".12"/>
+  <g stroke="#74B798" stroke-width="2.8" stroke-linecap="round">
+    <path d="M66 70v14M59 77h14M304 144v16M296 152h16"/><path d="M92 35v8M88 39h8" opacity=".7"/>
+  </g>
+  <circle cx="70" cy="127" r="3" fill="#89C5A4"/><circle cx="279" cy="29" r="3.5" fill="#A4D9B9"/><circle cx="317" cy="95" r="2.5" fill="#65B990"/>
+  <path d="M142 184v19c0 5 7 8 20 8s19-3 19-8v-19M197 184v19c0 5 7 8 19 8s19-3 19-8v-19" fill="#127352" filter="url(#smallShadow)"/>
+  <g filter="url(#shadow)">
+    <g>
+      <path d="M117 136 C112 147 105 161 105 177" stroke="#279568" stroke-width="18" stroke-linecap="round"/>
+      <ellipse cx="105" cy="177" rx="9.5" ry="10.5" fill="#279568"/>
+    </g>
+    <g class="hello-arm">
+      <path d="M245 136 C250 147 257 161 257 177" stroke="#279568" stroke-width="18" stroke-linecap="round"/>
+      <ellipse cx="257" cy="177" rx="9.5" ry="10.5" fill="#279568"/>
+    </g>
+    <rect x="123" y="115" width="115" height="89" rx="40" fill="url(#body)"/>
+    <path d="M139 151c-2-10 2-20 11-26" stroke="#B5F1CF" stroke-opacity=".6" stroke-width="3" stroke-linecap="round"/>
+    <rect x="163" y="155" width="36" height="23" rx="11.5" fill="#176D51" fill-opacity=".72"/>
+    <path d="m173 166 4 4 10-10" stroke="#DDFBED" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="171" y="29" width="19" height="24" rx="9.5" fill="#4DAA7A"/>
+    <circle cx="180.5" cy="29" r="7" fill="#D4F6D6"/>
+    <rect x="96" y="46" width="169" height="109" rx="51" fill="url(#head)"/>
+    <rect x="105" y="68" width="151" height="72" rx="33" fill="#3AA779"/>
+    <rect x="110" y="64" width="141" height="69" rx="33" fill="url(#screen)"/>
+    <path d="M130 75c10-8 21-8 32-8" stroke="white" stroke-opacity=".9" stroke-width="4" stroke-linecap="round"/>
+    <g class="mascot-eyes">
+      <ellipse cx="150.5" cy="96" rx="6" ry="8.5" fill="#176D51"/>
+      <ellipse cx="211.5" cy="96" rx="6" ry="8.5" fill="#176D51"/>
+      <circle cx="148.6" cy="93.3" r="1.7" fill="#F5FFF8"/>
+      <circle cx="209.6" cy="93.3" r="1.7" fill="#F5FFF8"/>
+    </g>
+    <path d="M170 110c6 7 16 7 22 0" stroke="#176D51" stroke-width="3.5" stroke-linecap="round"/>
+    <ellipse cx="132" cy="111" rx="7" ry="4" fill="#9DD8BB"/><ellipse cx="230" cy="111" rx="7" ry="4" fill="#9DD8BB"/>
+  </g>
+</svg>
