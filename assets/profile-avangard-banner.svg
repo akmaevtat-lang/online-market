@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="400" viewBox="0 0 1600 400"><defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#081f1a"/><stop offset=".62" stop-color="#154638"/><stop offset="1" stop-color="#287053"/></linearGradient>
+<linearGradient id="a" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#d1fbe6"/><stop offset=".6" stop-color="#6de0a7"/><stop offset="1" stop-color="#2e9769"/></linearGradient>
+<pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse"><path d="M48 0H0V48" fill="none" stroke="#92eac0" stroke-opacity=".07"/></pattern>
+<radialGradient id="glow"><stop stop-color="#64e0a1" stop-opacity=".2"/><stop offset="1" stop-color="#64e0a1" stop-opacity="0"/></radialGradient></defs>
+<rect width="1600" height="400" fill="url(#bg)"/><rect width="1600" height="400" fill="url(#grid)"/><ellipse cx="1120" cy="170" rx="480" ry="400" fill="url(#glow)"/>
+<g fill="none" stroke="#b3f7d3" stroke-opacity=".13"><path d="M-50 415 400-35M95 440 545-10M250 440 700-10M400 440 850-10"/><circle cx="1266" cy="197" r="248"/><circle cx="1266" cy="197" r="295"/></g>
+<path d="M864 400 1110-48h86L950 400Z" fill="#70d4a0" opacity=".12"/><path d="M1350 400 1103-48h89l247 448Z" fill="#c6f8de" opacity=".14"/>
+<path d="M1020 390 1208 52 1400 390h-90l-102-185-103 185z" fill="url(#a)"/><path d="m1168 325 40-72 41 72Z" fill="#f3fff8"/>
+<path d="M72 313h96" stroke="#7ee0aa" stroke-width="4" stroke-linecap="round"/><text x="72" y="146" font-family="Arial,sans-serif" font-weight="700" font-size="54" letter-spacing="7" fill="#eafff3">АВАНГАРД</text><text x="75" y="192" font-family="Arial,sans-serif" font-size="22" letter-spacing="2" fill="#a2d8be">ПРОМЫШЛЕННОЕ СНАБЖЕНИЕ</text><text x="75" y="229" font-family="Arial,sans-serif" font-size="20" fill="#a2d8be">Оборудование · Материалы · Услуги</text>
+</svg>
